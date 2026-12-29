@@ -142,9 +142,14 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://gh-stats.work/API?username=arjun250&show_icons=true&theme=tokyonight&hide_border=true](https://gh-stats.work/API?username=arjun250\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img height="165" src="[https://gh-stats.work/API/top-langs/?username=arjun250&layout=compact&theme=tokyonight&hide_border=true](https://gh-stats.work/API/top-langs/?username=arjun250\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+<p align="center">
+  <img height="165" src="https://gh-stats.work/API?username=arjun250&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://gh-stats.work/API/top-langs/?username=arjun250&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=arjun250&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=arjun250\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arjun250&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 
 ---
